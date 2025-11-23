@@ -21,9 +21,7 @@
   },
   "homepage": "https://github.com/novosadnazar/goit-js-hw-17-pagination1#readme",
   "devDependencies": {
+    "gh-pages": "^6.3.0",
     "parcel": "^2.16.1"
-  },
-  "dependencies": {
-    "gh-pages": "^6.3.0"
   }
 }
